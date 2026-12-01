@@ -1,0 +1,6 @@
+config/config.php
+public/downloads/*
+!public/downloads/.gitkeep
+*.pdf
+*.zip
+*.log
